@@ -1,0 +1,488 @@
+/* calendario_disponibilidad.css - Estilos para el modal del calendario con selector de hora */
+
+/* Modal del calendario */
+.modal-calendario {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 10000;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.modal-contenido {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    max-width: 700px;
+    width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+    animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 30px;
+    border-bottom: 2px solid #f0f0f0;
+    background: linear-gradient(135deg, #e92828 0%, #c41e1e 100%);
+    color: white;
+    border-radius: 16px 16px 0 0;
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.btn-cerrar {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    font-size: 28px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    font-weight: 300;
+}
+
+.btn-cerrar:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: rotate(90deg);
+}
+
+.modal-body {
+    padding: 30px;
+}
+
+/* Controles del calendario */
+.calendario-controles {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding: 0 10px;
+}
+
+.calendario-controles h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 600;
+    color: #333;
+}
+
+.btn-mes {
+    background: #e92828;
+    border: none;
+    color: white;
+    font-size: 24px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-mes:hover {
+    background: #c41e1e;
+    transform: scale(1.1);
+}
+
+.btn-mes:active {
+    transform: scale(0.95);
+}
+
+/* Grid del calendario */
+.calendario-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.dia-semana {
+    text-align: center;
+    font-weight: 600;
+    color: #666;
+    padding: 12px 0;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.dia-calendario {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.dia-calendario.vacio {
+    background: transparent;
+}
+
+.dia-calendario.disponible {
+    background: linear-gradient(135deg, #e8f5e9 0%, #f1f8f4 100%);
+    border: 2px solid #4caf50;
+    color: #2e7d32;
+}
+
+.dia-calendario.disponible:hover {
+    background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+    color: white;
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+    cursor: pointer;
+}
+
+.dia-calendario.reservado {
+    background: #ffebee;
+    border: 2px solid #ef5350;
+    color: #c62828;
+    opacity: 0.6;
+}
+
+.dia-calendario.pasado {
+    background: #f5f5f5;
+    border: 2px solid #e0e0e0;
+    color: #9e9e9e;
+    cursor: not-allowed;
+}
+
+.dia-calendario.hoy {
+    position: relative;
+}
+
+.dia-calendario.hoy::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 6px;
+    background: #e92828;
+    border-radius: 50%;
+}
+
+
+.dia-calendario.fin-semana.disponible {
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+    border: 3px solid #388e3c;
+    color: ##1b5e20;
+}
+
+.dia-calendario.fin-semana.disponible:hover {
+    background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+    color: white;
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+    cursor: pointer;
+}
+/* Selector de hora */
+.selector-hora {
+    animation: slideUp 0.3s ease;
+}
+
+.selector-hora h4 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.fecha-seleccionada-display {
+    text-align: center;
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 25px;
+    padding: 12px;
+    background: linear-gradient(135deg, #e8f5e9 0%, #f1f8f4 100%);
+    border-radius: 8px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.horarios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.btn-horario {
+    background: linear-gradient(135deg, #fff 0%, #f8f8f8 100%);
+    border: 2px solid #00a8e1;
+    padding: 18px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-weight: 500;
+}
+
+.btn-horario:hover:not(:disabled) {
+    background: linear-gradient(135deg, #00a8e1 0%, #0097cc 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 168, 225, 0.3);
+}
+
+.btn-horario:hover:not(:disabled) .hora-inicio,
+.btn-horario:hover:not(:disabled) .hora-fin {
+    color: white;
+}
+
+.btn-horario:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.hora-inicio {
+    font-size: 18px;
+    color: #00a8e1;
+    font-weight: 600;
+}
+
+.hora-fin {
+    font-size: 14px;
+    color: #666;
+}
+
+.btn-horario.horario-reservado {
+    background: #ffebee;
+    border-color: #ef5350;
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-horario.horario-reservado .hora-inicio,
+.btn-horario.horario-reservado .hora-fin {
+    color: #c62828;
+}
+
+.btn-volver {
+    width: 100%;
+    padding: 14px 20px;
+    background: #f5f5f5;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #666;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-volver:hover {
+    background: #e0e0e0;
+    border-color: #bbb;
+    color: #333;
+}
+
+/* Leyenda del calendario */
+.leyenda-calendario {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 2px solid #f0f0f0;
+    flex-wrap: wrap;
+}
+
+.leyenda-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #666;
+}
+
+.indicador {
+    width: 20px;
+    height: 20px;
+    border-radius: 6px;
+    border: 2px solid;
+}
+
+.indicador.disponible {
+    background: linear-gradient(135deg, #e8f5e9 0%, #f1f8f4 100%);
+    border-color: #4caf50;
+}
+
+.indicador.reservado {
+    background: #ffebee;
+    border-color: #ef5350;
+}
+
+.indicador.pasado {
+    background: #f5f5f5;
+    border-color: #e0e0e0;
+}
+
+/* Bot¨®n consultar disponibilidad */
+.btn-consultar-disponibilidad {
+    width: 100%;
+    padding: 16px 24px;
+    background: linear-gradient(135deg, #00a8e1 0%, #0097cc 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    box-shadow: 0 4px 12px rgba(0, 168, 225, 0.3);
+}
+
+.btn-consultar-disponibilidad:hover {
+    background: linear-gradient(135deg, #0097cc 0%, #0086b3 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 168, 225, 0.4);
+}
+
+.btn-consultar-disponibilidad:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(0, 168, 225, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .modal-contenido {
+        width: 95%;
+        max-height: 95vh;
+    }
+    
+    .modal-header {
+        padding: 20px;
+    }
+    
+    .modal-header h2 {
+        font-size: 20px;
+    }
+    
+    .modal-body {
+        padding: 20px;
+    }
+    
+    .calendario-controles h3 {
+        font-size: 18px;
+    }
+    
+    .btn-mes {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+    
+    .calendario-grid {
+        gap: 5px;
+    }
+    
+    .dia-calendario {
+        font-size: 14px;
+    }
+    
+    .dia-semana {
+        font-size: 12px;
+        padding: 8px 0;
+    }
+    
+    .horarios-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .leyenda-calendario {
+        gap: 15px;
+        font-size: 13px;
+    }
+}
+
+/* Animaci¨®n para notificaciones */
+@keyframes slideIn {
+    from {
+        transform: translateX(400px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOut {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(400px);
+        opacity: 0;
+    }
+}
+
+/* Estilos para el contenedor de fecha y hora seleccionada en el formulario */
+#fechaHoraSeleccionada {
+    animation: slideDown 0.4s ease;
+}
+
+@keyframes slideDown {
+    from {
+        max-height: 0;
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        max-height: 200px;
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

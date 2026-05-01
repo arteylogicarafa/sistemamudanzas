@@ -1,0 +1,5 @@
+[04-Dec-2025 08:47:36 America/New_York] PHP Warning:  stream_socket_enable_crypto(): SSL operation failed with code 1. OpenSSL Error messages:
+error:1408F10B:SSL routines:ssl3_get_record:wrong version number in /home/hwxgkocx/portesymudanzassaura.com/PHPMailer.php on line 55
+[15-Dec-2025 06:59:17 America/New_York] PHP Warning:  trim() expects parameter 1 to be string, array given in /home/hwxgkocx/portesymudanzassaura.com/PHPMailer/src/PHPMailer.php on line 1087
+[15-Dec-2025 07:03:55 America/New_York] PHP Warning:  trim() expects parameter 1 to be string, array given in /home/hwxgkocx/portesymudanzassaura.com/PHPMailer/src/PHPMailer.php on line 1087
+[15-Dec-2025 07:10:40 America/New_York] PHP Warning:  trim() expects parameter 1 to be string, array given in /home/hwxgkocx/portesymudanzassaura.com/PHPMailer/src/PHPMailer.php on line 1087

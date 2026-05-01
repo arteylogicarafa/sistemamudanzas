@@ -1,0 +1,2 @@
+[19-Dec-2025 11:39:37 America/New_York] PHP Warning:  mysqli_stmt::bind_param(): Number of elements in type definition string doesn't match number of bind variables in /home/hwxgkocx/portesymudanzassaura.com/mudanzas/api/guardar_bloqueo.php on line 59
+[19-Dec-2025 11:39:41 America/New_York] PHP Warning:  mysqli_stmt::bind_param(): Number of elements in type definition string doesn't match number of bind variables in /home/hwxgkocx/portesymudanzassaura.com/mudanzas/api/guardar_bloqueo.php on line 59

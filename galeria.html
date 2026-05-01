@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<!--[if lt IE 7 ]><html class="ie ie6" lang="en-US"> <![endif]-->
+<!--[if IE 7 ]><html class="ie ie7" lang="en-US"> <![endif]-->
+<!--[if gte IE 8]><html class="ie ie8" lang="en-US"> <![endif]-->
+
+<html dir="ltr" lang="en-US">
+
+    <head>
+        <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <link rel="icon" type="image/png" href="/img/faviconsaura.png">
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+        <!-- Google Fonts
+        ============================================= -->
+        <link href='https://fonts.googleapis.com/css?family=Lato:400,900,700,300' rel='stylesheet' type='text/css'>
+        <link href='https://fonts.googleapis.com/css?family=Montserrat:400,700' rel='stylesheet' type='text/css'>
+
+        <!-- Stylesheets
+        ============================================= -->
+        <link rel="stylesheet" href="css/plugin.css" type="text/css" />
+        <link rel="stylesheet" href="css/style.css" type="text/css" />
+        <link rel="stylesheet" href="css/responsive.css" type="text/css" />
+
+        <!-- JavaScripts
+        ============================================= -->
+        <script type="text/javascript" src="js/jquery.js"></script>
+
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+
+        <!--[if IE]>
+        <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+        <![endif]-->
+
+        <title>Galería de Mudanzas | Trabajos Realizados por Portes y Mudanzas Saura</title>
+<meta name="description" content="Vea imágenes de nuestras mudanzas, transporte de muebles y proyectos realizados. Calidad y cuidado en cada traslado que realiza Portes y Mudanzas Saura.">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KNZVP6RP');</script>
+<!-- End Google Tag Manager -->
+<!-- INICIO BURBUJA WHATSAPP -->
+<style>
+.top-header ul li i {
+
+    color: #ffffff !important;
+}
+  .whatsapp-bubble {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background-color: #25D366;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 9999;
+  }
+
+  .whatsapp-bubble img {
+    width: 35px;      /* imagen estable */
+    height: 35px;
+  }
+</style>
+
+<div class="whatsapp-bubble" id="whatsappBubble">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</div>
+
+<script>
+  document.getElementById('whatsappBubble').addEventListener('click', function () {
+      window.open("https://wa.me/34642073788", "_blank");
+  });
+</script>
+<!-- FIN BURBUJA WHATSAPP -->
+
+ <style>
+        /* Estilos para uniformar el tamaño de las imágenes de la galería */
+        .services-thumb {
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .services-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }   
+            div#status {
+                display: none !important;
+            }
+    </style>
+    </head>
+
+    <body onload="hideTotal()">
+        <div id="preloader">
+            <div id="status">
+                <img src="img/logo.png" alt="" />
+            </div>
+        </div>
+
+        <!-- MAIN WRAPPER
+        ============================================= -->
+        <div id="main-wrapper" class="clearfix">
+
+            <!-- HEADER
+            ============================================= -->
+            <header id="header" class="clearfix">
+                <div class="site-header">
+                    <div class="container">
+                        <div class="row">
+                            <div class="top-header clearfix">
+                                <div class="logo col-md-2">
+                                    <a href="index.html">
+                                        <img src="img/logo.png" alt="" width="70"/>
+                                    </a>
+                                </div>
+
+                                <div class="info col-md-10">
+                                    <ul style="display: flex; justify-content: space-between; align-items: center; width: 100%; margin: 0; padding: 0; list-style: none;">
+                                       <li style="background-color: #0c0c0c; border-radius: 5px; padding: 10px 15px; flex: 1; margin: 0 5px; display: flex; align-items: center;">
+                                            <i class="fa-solid fa-triangle-exclamation" style="color: white; font-size: 24px; margin-right: 10px;"></i>
+                                            <div>
+                                                <span class="heading" style="color: white; display: block; font-size: 12px;">Urgencias 6am-10pm</span>
+                                                <span style="display: block;"><a href="tel:625212014" style="color: white; font-weight: bold; font-size: 14px;" target="_blank">625 212 014</a></span>
+                                            </div>
+                                        </li>
+                                        <li style="flex: 1; margin: 0 5px; display: flex; align-items: center;">
+                                            <i class="fa fa-clock-o" style="font-size: 24px; margin-right: 10px; color: #d32f2f;"></i>
+                                            <div>
+                                                <span class="heading" style="display: block; font-size: 12px;">Horario</span>
+                                                <span style="display: block; font-size: 14px;">Lun - Sab: 09.00 - 17.00</span>
+                                            </div>
+                                        </li>
+                                        <li style="flex: 1; margin: 0 5px; display: flex; align-items: center;">
+                                            <i class="fa fa-phone" style="font-size: 24px; margin-right: 10px; color: #d32f2f;"></i>
+                                            <div>
+                                                <span class="heading" style="display: block; font-size: 12px;">Llámanos</span>
+                                                <span style="display: block; font-size: 14px;"><a href="tel:+34642073788" style="color: #d32f2f; font-weight: bold;">642 073 788</a></span>
+                                            </div>
+                                        </li>
+                                        <li class="last" style="flex: 1; margin: 0 5px; display: flex; align-items: center;">
+                                            <i class="fa fa-envelope" style="font-size: 24px; margin-right: 10px; color: #d32f2f;"></i>
+                                            <div>
+                                                <span class="heading" style="display: block; font-size: 12px;">Email</span>
+                                                <span style="display: block; font-size: 13px;"><a href="mailto:info@portesymudanzassaura.com" style="color: #d32f2f;">info@portesymudanzassaura.com</a></span>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="slide-buttons">
+                                    <button id="slide-buttons" class="slide-button icon icon-navicon"></button>
+                                </div>
+                            </div>
+
+                            <div class="navigation">
+                                <div class="main-menu">
+                                    <ul class="menu">
+                                        <li class="has-sub"><a href="index.html">Inicio</a></li>
+                                        <li><a href="galeria.html">Galería</a></li>
+                           
+                                        <li><a href="nosotros.html">Nosotros</a></li>
+                                        <li><a href="servicios.html">Servicios</a></li>
+                                    </ul>
+
+                                    <div class="right-section">
+                                      <div class="search">
+                                        <a href="https://www.portesymudanzassaura.com/mudanzas/login.php">
+                                          <i class="fa fa-user"></i>
+                                        </a>
+                                      </div>
+                                      <div class="quote-link">
+                                        <a href="https://www.portesymudanzassaura.com/mudanzas/paso1_mudanza.php">Presupuestos</a>
+                                      </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Mobile
+                ============================================= -->
+                <nav id="c-menu--slide-right" class="c-menu c-menu--slide-right">
+                    <button class="c-menu__close icon icon-close"></button>
+
+                    <ul class="slide-menu-items">
+                                        <li class="has-sub"><a href="index.html">Inicio</a></li>
+                                        <li><a href="galeria.html">Galería</a></li>
+                                        
+                                        <li><a href="nosotros.html">Nosotros</a></li>
+                                        <li><a href="servicios.html">Servicios</a></li>
+                                        <li><a href="#" onclick="openModal(); return false;" class="button-normal with-icon">
+                                        Solicitar presupuesto</a></li>
+                    </ul>
+
+                    <div class="info">
+                        <ul>
+                                         <li>
+                                            <i class="fa-solid fa-triangle-exclamation"></i>
+                                            <p>
+                                            <span class="heading">Urgencias 6am-10pm</span>
+                                            <span><a href="tel:625212014" style="color: white; font-weight: bold; font-size: 14px;" target="_blank">625 212 014</a></span>
+                                            </p>
+                                        </li>
+                                        <li>
+                                            <i class="fa fa-clock-o"></i>
+                                            <p>
+                                                <span class="heading">Horario</span>
+                                                <span>Lun - Sab: 09.00 - 17.00</span>
+                                            </p>
+                                        </li>
+                                        <li>
+                                            <i class="fa fa-phone"></i>
+                                            <p>
+                                                <span class="heading">Llámanos</span>
+                                               <span><a href="tel:+34642073788">642 073 788</a></span>
+                                            </p>
+                                        </li>
+                                        <li class="last">
+                                            <i class="fa fa-envelope"></i>
+                                            <p>
+                                                <span class="heading">Email</span>
+                                                <span style="display: block; font-size: 13px;"><a href="mailto:info@portesymudanzassaura.com" style="color: #d32f2f;">info@portesymudanzassaura.com</a></span>
+                                            </p>
+                                        </li>
+                                    </ul>
+                    </div>
+                </nav>
+
+                <div id="slide-overlay" class="slide-overlay"></div>
+                <!-- Menu Mobile End -->
+            </header>
+            <!-- HEADER END -->
+
+        <!-- PAGE TITLE START
+            ============================================= -->
+            <section class="page-title wrapper clearfix" style="background-image: url(img/ima4.jpg);">
+                <div class="container">
+                    <div class="row">
+                        <div class="title-wrap wow fadeIn" data-wow-delay="1s">
+                            <h1>Galería</h1>
+                            <div class="breadcrumbs">
+                                <p>Estas aquí : 
+                                <span><a href="index.html">Inicio</a></span>
+                                <span class="arrow"><i class="icon icon-arrow-right"></i></span>
+                                <span>Galería</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- PAGE TITLE END -->
+
+         <!-- CONTENT START
+            ============================================= -->
+            <section id="content" class="clearfix">
+              <!-- SERVICES START
+                ============================================= -->
+                <div class="services-page wrapper bg-color">
+                    <div class="container">
+                        <div class="row">
+                            <div class="services-wrap row">
+                                <div class="item col-md-4 wow fadeInUp" data-wow-delay="0.3s">
+                                    <div class="services-content">
+                                        <div class="services-thumb">
+                                            <a href="#">
+                                                <img src="img/fe5ab7e0-4d89-40d8-ad13-a9ea5fcb854e.jpg" alt="Mudanza Portes y Mudanzas Saura" />
+                                                <div class="overlay"></div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="item col-md-4 wow fadeInUp" data-wow-delay="0.6s">
+                                    <div class="services-content">
+                                        <div class="services-thumb">
+                                            <a href="#">
+                                                <img src="img/bb4bb64e-c5ad-44e0-bacd-cd78f74fdda0.jpg" alt="Mudanza Portes y Mudanzas Saura" />
+                                                <div class="overlay"></div>
+                                            </a>
+                                        </div>
+                                   </div>
+                                </div>
+
+                                <div class="item col-md-4 wow fadeInUp" data-wow-delay="0.9s">
+                                    <div class="services-content">
+                                        <div class="services-thumb">
+                                            <a href="#">
+                                                <img src="img/a1691c0b-6f31-486e-ba15-4460b0c837b1.jpg" alt="Mudanza Portes y Mudanzas Saura" />
+                                                <div class="overlay"></div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="item col-md-4 wow fadeInUp" data-wow-delay="1.2s">
+                                    <div class="services-content">
+                                        <div class="services-thumb">
+                                            <a href="#">
+                                                <img src="img/916df19b-fac5-4a7d-8e47-fbbbb6f2ac7d.jpg" alt="Mudanza Portes y Mudanzas Saura" />
+                                                <div class="overlay"></div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="item col-md-4 wow fadeInUp" data-wow-delay="1.5s">
+                                    <div class="services-content">
+                                        <div class="services-thumb">
+                                            <a href="#">
+                                                <img src="img/4c6fb738-8f9c-4c56-96e9-23ba20bef761.jpg" alt="Mudanza Portes y Mudanzas Saura" />
+                                                <div class="overlay"></div>
+                                            </a>
+                                        </div>
+                                   </div>
+                                </div>
+
+                                <div class="item col-md-4 wow fadeInUp" data-wow-delay="1.8s">
+                                    <div class="services-content">
+                                        <div class="services-thumb">
+                                            <a href="#">
+                                                <img src="img/646c3a07-103c-4cab-8baa-2044c3eebc8b.jpg" alt="Mudanza Portes y Mudanzas Saura" />
+                                                <div class="overlay"></div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="item col-md-4 wow fadeInUp" data-wow-delay="2.1s">
+                                    <div class="services-content">
+                                        <div class="services-thumb">
+                                            <a href="#">
+                                                <img src="img/cc82ef69-791a-4b7b-ae24-0326ff80cf9b.jpg" alt="Mudanza Portes y Mudanzas Saura" />
+                                                <div class="overlay"></div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="item col-md-4 wow fadeInUp" data-wow-delay="2.4s">
+                                    <div class="services-content">
+                                        <div class="services-thumb">
+                                            <a href="#">
+                                                <img src="img/3378a0c9-a647-42a8-9612-1f3c8746590b.jpg" alt="Mudanza Portes y Mudanzas Saura" />
+                                                <div class="overlay"></div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="item col-md-4 wow fadeInUp" data-wow-delay="2.7s">
+                                    <div class="services-content">
+                                        <div class="services-thumb">
+                                            <a href="#">
+                                                <img src="img/dd33e05b-e6ed-4495-8276-ab558e5deed2.jpg" alt="Mudanza Portes y Mudanzas Saura" />
+                                                <div class="overlay"></div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+                <!-- SERVICES END -->  
+                
+
+
+
+
+
+            </section>
+            <!-- CONTENT END -->
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KNZVP6RP"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->        
+            <!-- FOOTER START
+            ============================================= -->
+            <footer id="footer" class="wrapper clearfix">
+                <!-- COPYRIGHT START
+                ============================================= -->
+                <div class="copyright text-center">
+                    <div class="container">
+                        <div class="social-icon">
+                            <ul>
+                                <li><a href="https://www.facebook.com/portesymudanzas.saura#"><i class="fa fa-facebook"></i></a></li>
+                                <li><a href="https://api.whatsapp.com/send/?phone=34642073788&text&type=phone_number&app_absent=0"><i class="fa fa-whatsapp"></i></a></li>
+                                <li><a href="https://www.instagram.com/portesymudanzas_saura/"><i class="fa fa-instagram"></i></a></li>
+
+                            </ul>
+                        </div>
+                        <p>Copyright © Todos los derechos reservados.</p>
+                    </div>
+                </div>
+                <!-- COPYRIGHT END -->
+
+            </footer>
+            <!-- FOOTER END -->
+
+        </div>
+        <!-- MAIN WRAPPER END -->
+
+        <!-- Footer Scripts
+        ===================================================================== -->
+        <!-- External -->
+        <script type="text/javascript" src="js/plugin.js"></script>
+        <script type="text/javascript" src="js/main.js"></script>
+        <script type="text/javascript" src="js/formcalculations.js"></script>
+        
+        <!-- Script para ocultar el preloader -->
+        <script>
+        function hideTotal() {
+            // Ocultar preloader cuando la página carga
+            setTimeout(function() {
+                document.getElementById('preloader').style.display = 'none';
+            }, 500);
+        }
+        
+        // También ocultar cuando todo esté listo
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('preloader').style.display = 'none';
+            }, 500);
+        });
+        </script>
+    </body>
+</html>

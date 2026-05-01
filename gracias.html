@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<!--[if lt IE 7 ]><html class="ie ie6" lang="en-US"> <![endif]-->
+<!--[if IE 7 ]><html class="ie ie7" lang="en-US"> <![endif]-->
+<!--[if gte IE 8]><html class="ie ie8" lang="en-US"> <![endif]-->
+
+<html dir="ltr" lang="en-US">
+
+    <head>
+        <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <link rel="icon" type="image/png" href="/img/faviconsaura.png">
+
+        <!-- Google Fonts
+        ============================================= -->
+        <link href='https://fonts.googleapis.com/css?family=Lato:400,900,700,300' rel='stylesheet' type='text/css'>
+        <link href='https://fonts.googleapis.com/css?family=Montserrat:400,700' rel='stylesheet' type='text/css'>
+
+        <!-- Stylesheets
+        ============================================= -->
+        <link rel="stylesheet" href="css/plugin.css" type="text/css" />
+        <link rel="stylesheet" href="css/style.css" type="text/css" />
+        <link rel="stylesheet" href="css/responsive.css" type="text/css" />
+
+        <!-- JavaScripts
+        ============================================= -->
+        <script type="text/javascript" src="js/jquery.js"></script>
+
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+
+        <!--[if IE]>
+        <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+        <![endif]-->
+
+        <title>Gracias por Contactarnos | Portes y Mudanzas Saura</title>
+        <meta name="description" content="Hemos recibido su solicitud. Nuestro equipo se pondrá en contacto con usted en breve para atender sus necesidades de mudanza y transporte.">
+
+        <style>
+            .thank-you-section {
+                padding: 80px 0;
+                text-align: center;
+            }
+
+            .thank-you-content {
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 60px 40px;
+                background: #fff;
+                border-radius: 10px;
+                box-shadow: 0 0 30px rgba(0,0,0,0.1);
+            }
+
+            .thank-you-icon {
+                width: 100px;
+                height: 100px;
+                margin: 0 auto 30px;
+                background: #4CAF50;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                animation: scaleIn 0.5s ease-out;
+            }
+
+            .thank-you-icon i {
+                font-size: 50px;
+                color: #fff;
+            }
+
+            @keyframes scaleIn {
+                from {
+                    transform: scale(0);
+                    opacity: 0;
+                }
+                to {
+                    transform: scale(1);
+                    opacity: 1;
+                }
+            }
+
+            .thank-you-content h1 {
+                font-size: 42px;
+                color: #333;
+                margin-bottom: 20px;
+                font-weight: 700;
+            }
+
+            .thank-you-content h2 {
+                font-size: 24px;
+                color: #666;
+                margin-bottom: 30px;
+                font-weight: 400;
+            }
+
+            .thank-you-content p {
+                font-size: 16px;
+                color: #777;
+                line-height: 1.8;
+                margin-bottom: 20px;
+            }
+
+            .next-steps {
+                margin: 50px 0;
+                text-align: left;
+            }
+
+            .next-steps h3 {
+                font-size: 26px;
+                color: #333;
+                margin-bottom: 30px;
+                text-align: center;
+                font-weight: 700;
+            }
+
+            .step-item {
+                display: flex;
+                align-items: flex-start;
+                margin-bottom: 25px;
+                padding: 20px;
+                background: #f9f9f9;
+                border-radius: 8px;
+                transition: all 0.3s ease;
+            }
+
+            .step-item:hover {
+                background: #f0f0f0;
+                transform: translateX(5px);
+            }
+
+            .step-number {
+                width: 40px;
+                height: 40px;
+                background: #333;
+                color: #fff;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: 700;
+                font-size: 18px;
+                margin-right: 20px;
+                flex-shrink: 0;
+            }
+
+            .step-content h4 {
+                font-size: 18px;
+                color: #333;
+                margin-bottom: 8px;
+                font-weight: 700;
+            }
+
+            .step-content p {
+                font-size: 15px;
+                color: #666;
+                margin: 0;
+            }
+
+            .contact-info {
+                background: #333;
+                color: #fff;
+                padding: 40px;
+                border-radius: 8px;
+                margin: 40px 0;
+            }
+
+            .contact-info h3 {
+                font-size: 24px;
+                margin-bottom: 25px;
+                color: #fff;
+            }
+
+            .contact-info-item {
+                display: flex;
+                align-items: center;
+                margin-bottom: 20px;
+            }
+
+            .contact-info-item i {
+                font-size: 24px;
+                margin-right: 15px;
+                color: #4CAF50;
+            }
+
+            .contact-info-item p {
+                margin: 0;
+                font-size: 16px;
+                color: #fff;
+            }
+
+            .contact-info-item p strong {
+                display: block;
+                font-size: 14px;
+                color: #ccc;
+                margin-bottom: 5px;
+            }
+
+            .button-group {
+                margin-top: 40px;
+            }
+
+            .button-group .button-normal {
+                margin: 0 10px;
+            }
+
+            @media (max-width: 768px) {
+                .thank-you-content {
+                    padding: 40px 20px;
+                }
+
+                .thank-you-content h1 {
+                    font-size: 32px;
+                }
+
+                .thank-you-content h2 {
+                    font-size: 20px;
+                }
+
+                .step-item {
+                    flex-direction: column;
+                }
+
+                .step-number {
+                    margin-bottom: 15px;
+                }
+
+                .button-group .button-normal {
+                    display: block;
+                    margin: 10px 0;
+                    width: 100%;
+                }
+            }
+        </style>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KNZVP6RP');</script>
+<!-- End Google Tag Manager -->
+    </head>
+
+    <body>
+        <div id="preloader">
+            <div id="status">
+                <img src="img/logo.png" alt="" />
+            </div>
+        </div>
+
+        <!-- MAIN WRAPPER
+        ============================================= -->
+        <div id="main-wrapper" class="clearfix">
+
+            <!-- HEADER
+            ============================================= -->
+            <header id="header" class="clearfix">
+                <div class="site-header">
+                    <div class="container">
+                        <div class="row">
+                            <div class="top-header clearfix">
+                                <div class="logo col-md-4">
+                                    <a href="index.html">
+                                        <img src="img/logo.png" alt="" width="70"/>
+                                    </a>
+                                </div>
+
+                                <div class="info col-md-8">
+                                    <ul>
+                                        <li>
+                                            <i class="fa fa-clock-o"></i>
+                                            <p>
+                                                <span class="heading">Horario</span>
+                                                <span>Lun - Sab: 09.00 - 17.00</span>
+                                            </p>
+                                        </li>
+                                        <li>
+                                            <i class="fa fa-phone"></i>
+                                            <p>
+                                                <span class="heading">Llámanos</span>
+                                                <span><a href="tel:+34642073788">642 073 788</a></span>
+                                            </p>
+                                        </li>
+                                        <li class="last">
+                                            <i class="fa fa-envelope"></i>
+                                            <p>
+                                                <span class="heading">Email</span>
+                                                <span><a href="mailto:info@portesymudanzassaura.com">info@portesymudanzassaura.com</a></span>
+                                            </p>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="slide-buttons">
+                                    <button id="slide-buttons" class="slide-button icon icon-navicon"></button>
+                                </div>
+                            </div>
+
+                            <div class="navigation">
+                                <div class="main-menu">
+                                    <ul class="menu">
+                                        <li class="has-sub"><a href="index.html">Inicio</a></li>
+                                        <li><a href="galeria.html">Galería</a></li>
+                                        <li><a href="Contactos.html">Contacto</a></li>
+                                        <li><a href="nosotros.html">Nosotros</a></li>
+                                        <li><a href="servicios.html">Servicios</a></li>
+                                    </ul>
+
+                                    <div class="right-section">
+                                      <div class="search">
+                                        <a href="https://www.portesymudanzassaura.com/mudanzas/login.php">
+                                          <i class="fa fa-user"></i>
+                                        </a>
+                                      </div>
+                                      <div class="quote-link">
+                                        <a href="https://www.portesymudanzassaura.com/mudanzas/paso1_mudanza.php">Presupuestos</a>
+                                      </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Mobile
+                ============================================= -->
+                <nav id="c-menu--slide-right" class="c-menu c-menu--slide-right">
+                    <button class="c-menu__close icon icon-close"></button>
+
+                    <ul class="slide-menu-items">
+                        <li class="has-sub"><a href="index.html">Inicio</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="Contactos.html">Contacto</a></li>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="Contactos.html">Presupuestos</a></li>
+                    </ul>
+
+                    <div class="info">
+                        <ul>
+                            <li>
+                                <i class="fa fa-clock-o"></i>
+                                <p>
+                                    <span class="heading">Horario</span>
+                                    <span>Lun - Sab: 09.00 - 17.00</span>
+                                </p>
+                            </li>
+                            <li>
+                                <i class="fa fa-phone"></i>
+                                <p>
+                                    <span class="heading">Llámanos</span>
+                                                <span><a href="tel:+34642073788">642 073 788</a></span>
+                                </p>
+                            </li>
+                            <li class="last">
+                                <i class="fa fa-envelope"></i>
+                                <p>
+                                   <span class="heading">Email</span>
+                                                <span><a href="mailto:info@portesymudanzassaura.com">info@portesymudanzassaura.com</a></span>
+                                </p>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+
+                <div id="slide-overlay" class="slide-overlay"></div>
+                <!-- Menu Mobile End -->
+            </header>
+            <!-- HEADER END -->
+
+            <!-- PAGE TITLE START
+            ============================================= -->
+            <section class="page-title wrapper clearfix" style="background-image: url(img/ima1.webp);">
+                <div class="container">
+                    <div class="row">
+                        <div class="title-wrap wow fadeIn" data-wow-delay="1s">
+                            <h1>¡Gracias!</h1>
+                            <div class="breadcrumbs">
+                                <p>Estás aquí : 
+                                <span><a href="index.html">Inicio</a></span>
+                                <span class="arrow"><i class="icon icon-arrow-right"></i></span>
+                                <span>Gracias</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- PAGE TITLE END -->
+
+            <!-- CONTENT START
+            ============================================= -->
+            <section id="content" class="clearfix">
+                <div class="thank-you-section">
+                    <div class="container">
+                        <div class="row">
+                            <div class="thank-you-content wow fadeIn">
+                                <div class="thank-you-icon">
+                                    <i class="fa fa-check"></i>
+                                </div>
+                                
+                                <h1>¡Mensaje Recibido!</h1>
+                                <h2>Gracias por confiar en Portes y Mudanzas Saura</h2>
+                                
+                                <p>
+                                    Hemos recibido su solicitud correctamente y nuestro equipo la está revisando en este momento. En breve nos pondremos en contacto con usted para ofrecerle la mejor solución personalizada.
+                                </p>
+
+                
+
+                                <div class="contact-info">
+         
+
+                                <div class="button-group">
+                                    <a href="index.html" class="button-normal">
+                                        Volver al inicio
+                                    </a>
+                                    <a href="servicios.html" class="button-normal with-icon">
+                                        Ver nuestros servicios
+                                        <i class="icon icon-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- CONTENT END -->
+
+            <!-- PARALLAX SECTION
+            ============================================= -->
+            <section class="parallax-section">
+                <div class="parallax-overlay">
+                    <div class="parallax-content">
+                        <h2>Más de 15 años de experiencia en mudanzas y transporte</h2>
+                        <p class="texts"> 
+                            Somos especialistas en ofrecer soluciones integrales de mudanzas, 
+                            transporte y almacenamiento con la máxima profesionalidad y cuidado.
+                        </p>
+                        <a href="nosotros.html" class="button-normal with-icon">
+                            Conoce más sobre nosotros
+                            <i class="icon icon-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOOTER START
+            ============================================= -->
+            <footer id="footer" class="wrapper clearfix">
+                <!-- COPYRIGHT START
+                ============================================= -->
+                <div class="copyright text-center">
+                    <div class="container">
+                        <div class="social-icon">
+                            <ul>
+                                <li><a href="https://www.facebook.com/portesymudanzas.saura#"><i class="fa fa-facebook"></i></a></li>
+                                <li><a href="https://api.whatsapp.com/send/?phone=34642073788&text&type=phone_number&app_absent=0"><i class="fa fa-whatsapp"></i></a></li>
+                                <li><a href="https://www.instagram.com/portesymudanzas_saura/"><i class="fa fa-instagram"></i></a></li>
+                            </ul>
+                        </div>
+                        <p>Copyright © Todos los derechos reservados.</p>
+                    </div>
+                </div>
+                <!-- COPYRIGHT END -->
+            </footer>
+            <!-- FOOTER END -->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KNZVP6RP"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+        </div>
+        <!-- MAIN WRAPPER END -->
+
+        <!-- Footer Scripts
+        ============================================= -->
+        <!-- External -->
+        <script type="text/javascript" src="js/plugin.js"></script>
+        <script type="text/javascript" src="js/main.js"></script>
+    </body>
+</html>

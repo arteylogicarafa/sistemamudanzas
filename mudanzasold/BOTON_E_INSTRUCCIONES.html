@@ -1,0 +1,94 @@
+<!-- ============================================ -->
+<!-- BOTÓN CONSULTAR DISPONIBILIDAD -->
+<!-- ============================================ -->
+
+<!-- 
+INSTRUCCIONES:
+1. Copia este código HTML
+2. Pégalo DESPUÉS de los campos de fecha y hora en paso1_mudanza__4_.php
+   (Aproximadamente después de la línea 175, donde termina el select de hora)
+-->
+
+<button type="button" class="btn-consultar-disponibilidad" onclick="abrirModalCalendario()">
+    📅 Consultar Disponibilidad de Fechas
+</button>
+
+
+<!-- ============================================ -->
+<!-- ENLACES A CSS Y JS (Agregar en el <head>) -->
+<!-- ============================================ -->
+
+<!--
+INSTRUCCIONES:
+1. Busca en paso1_mudanza__4_.php la línea que dice:
+   <link rel="stylesheet" href="paso1.css">
+   
+2. DESPUÉS de esa línea, agrega:
+-->
+
+<link rel="stylesheet" href="calendario_disponibilidad.css">
+<script src="calendario_disponibilidad.js" defer></script>
+
+
+<!-- ============================================ -->
+<!-- ARCHIVOS QUE NECESITAS SUBIR AL SERVIDOR -->
+<!-- ============================================ -->
+
+<!--
+1. obtener_reservas_mes.php      - Backend PHP para obtener reservas
+2. calendario_disponibilidad.css - Estilos del calendario
+3. calendario_disponibilidad.js  - Lógica del calendario
+4. Este botón HTML (copiar y pegar en el formulario)
+-->
+
+
+<!-- ============================================ -->
+<!-- UBICACIÓN EXACTA DEL BOTÓN -->
+<!-- ============================================ -->
+
+<!--
+En paso1_mudanza__4_.php, busca esta sección (aproximadamente línea 168-175):
+
+    <div class="form-group">
+        <label>Hora</label>
+        <select name="hora_mudanza" id="hora_mudanza" required>
+            <option value="">Seleccionar hora</option>
+            ... opciones de hora ...
+        </select>
+    </div>
+</div>
+
+JUSTO DESPUÉS del </div> de cierre, agrega el botón:
+
+    <button type="button" class="btn-consultar-disponibilidad" onclick="abrirModalCalendario()">
+        📅 Consultar Disponibilidad de Fechas
+    </button>
+
+-->
+
+
+<!-- ============================================ -->
+<!-- EJEMPLO DE CÓMO DEBE QUEDAR -->
+<!-- ============================================ -->
+
+<!--
+ANTES:
+<div class="form-group">
+    <label>Hora</label>
+    <select name="hora_mudanza" id="hora_mudanza" required>
+        ...
+    </select>
+</div>
+
+DESPUÉS:
+<div class="form-group">
+    <label>Hora</label>
+    <select name="hora_mudanza" id="hora_mudanza" required>
+        ...
+    </select>
+</div>
+
+<button type="button" class="btn-consultar-disponibilidad" onclick="abrirModalCalendario()">
+    📅 Consultar Disponibilidad de Fechas
+</button>
+-->

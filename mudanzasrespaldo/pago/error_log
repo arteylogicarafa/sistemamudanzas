@@ -1,0 +1,21 @@
+[21-Nov-2025 19:39:10 America/New_York] PHP Warning:  include(signatureUtils/signature.php): failed to open stream: No such file or directory in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 3
+[21-Nov-2025 19:39:10 America/New_York] PHP Warning:  include(signatureUtils/signature.php): failed to open stream: No such file or directory in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 3
+[21-Nov-2025 19:39:10 America/New_York] PHP Warning:  include(): Failed opening 'signatureUtils/signature.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 3
+[21-Nov-2025 19:39:10 America/New_York] PHP Fatal error:  Uncaught Error: Class 'Utils' not found in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 21
+[21-Nov-2025 19:40:07 America/New_York] PHP Warning:  include(signatureUtils/signature.php): failed to open stream: No such file or directory in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 3
+[21-Nov-2025 19:40:07 America/New_York] PHP Warning:  include(signatureUtils/signature.php): failed to open stream: No such file or directory in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 3
+[21-Nov-2025 19:40:07 America/New_York] PHP Warning:  include(): Failed opening 'signatureUtils/signature.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 3
+[21-Nov-2025 19:40:07 America/New_York] PHP Fatal error:  Uncaught Error: Class 'Utils' not found in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 21
+[21-Nov-2025 19:41:20 America/New_York] PHP Warning:  include(signatureUtils/signature.php): failed to open stream: No such file or directory in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 13
+[21-Nov-2025 19:41:20 America/New_York] PHP Warning:  include(signatureUtils/signature.php): failed to open stream: No such file or directory in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 13
+[21-Nov-2025 19:41:20 America/New_York] PHP Warning:  include(): Failed opening 'signatureUtils/signature.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 13
+[21-Nov-2025 19:48:17 America/New_York] PHP Notice:  Undefined variable: data in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 37
+[21-Nov-2025 19:48:17 America/New_York] PHP Notice:  Undefined variable: params in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 38
+[21-Nov-2025 19:48:17 America/New_York] PHP Notice:  Undefined variable: params in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 39
+[21-Nov-2025 19:49:22 America/New_York] PHP Notice:  Undefined variable: data in /home/hwxgkocx/mudanzas.cocolytics.com/mudanzas/pago/pago.php on line 84
